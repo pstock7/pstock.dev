@@ -11,9 +11,6 @@ mkdir -p .resume-build
 pdflatex -interaction=nonstopmode -halt-on-error \
   -output-directory=.resume-build \
   resume/patrick-stock-resume.tex
-pdflatex -interaction=nonstopmode -halt-on-error \
-  -output-directory=.resume-build \
-  resume/patrick-stock-resume.tex
 cp .resume-build/patrick-stock-resume.pdf static/patrick-stock-resume.pdf
 ```
 
