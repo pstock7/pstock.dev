@@ -63,7 +63,7 @@
                date="August 2024 - Present") %}
 
 - **Focus:** Networking & Cybersecurity
-- **Courses Completed:** Information Theory, Network Architecture and Protocols, System and Software Security
+- **Courses Completed:** Information Theory, Network Architecture and Protocols, System and Software Security, Network Security
 {% end %}
 
 {% resume_card(title="Bachelor of Science in Computer Engineering",
